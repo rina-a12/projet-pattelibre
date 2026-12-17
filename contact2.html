@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Les Pattes Libres</title>
+    <link rel="stylesheet" href="./assets/css/style-evan2.css" />
+    <link rel="stylesheet" href="./assets/css/contact.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./index-evan.html" aria-label="Les Pattes Libres - accueil">
+        <img class="logo" src="./assets/img/ressources/logo-.png" alt="Les Pattes Libres" />
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav class="navbar" id="navigation" aria-label="Navigation principale">
+        <ul class="nav-links">
+          <li><a href="./index-evan.html">Accueil</a></li>
+          <li><a href="./index-evan2.html">Adopter</a></li>
+          <li><a href="./contact2.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro contact-intro">
+        <p>Les Pattes Libres</p>
+        <h1>Contactez-nous</h1>
+        <p>Vous souhaitez adopter un animal ou poser une question ? Notre équipe est là pour vous répondre.</p>
+      </section>
+
+      <div class="contact-content">
+        <section class="contact-info">
+          <h2>Nos coordonnées</h2>
+          <p><strong>Adresse :</strong> 12 rue des Érables</p>
+          <p><strong>Téléphone :</strong> <a href="tel:+33236124547">02 36 12 45 47</a></p>
+          <p><strong>Email :</strong> <a href="mailto:lespatteslibres@gmail.com">lespatteslibres@gmail.com</a></p>
+
+          <h2 class="hours-title">Horaires d'ouverture</h2>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Jour</th>
+                <th scope="col">Horaires</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Lundi</td><td>Fermé</td></tr>
+              <tr><td>Mardi</td><td>10h00 - 17h00</td></tr>
+              <tr><td>Mercredi</td><td>10h00 - 17h00</td></tr>
+              <tr><td>Jeudi</td><td>9h00 - 15h30</td></tr>
+              <tr><td>Vendredi</td><td>10h00 - 17h00</td></tr>
+              <tr><td>Samedi</td><td>Fermé</td></tr>
+              <tr><td>Dimanche</td><td>14h00 - 17h00</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <form class="contact-form" action="#" method="post">
+          <div>
+            <p class="contact-eyebrow">Votre projet</p>
+            <h2>Demande d'adoption</h2>
+            <p class="form-notice">Remplissez ce formulaire si vous souhaitez adopter un animal de notre refuge.</p>
+          </div>
+
+          <h3>Vos informations</h3>
+          <div class="form-field">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" autocomplete="family-name" required />
+          </div>
+          <div class="form-field">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" autocomplete="given-name" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+          </div>
+          <div class="form-field">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" autocomplete="tel" required />
+          </div>
+          <div class="form-field">
+            <label for="adresse">Adresse</label>
+            <input type="text" id="adresse" name="adresse" autocomplete="street-address" required />
+          </div>
+
+          <h3>Votre adoption</h3>
+          <div class="form-field">
+            <label for="animal">Animal souhaité</label>
+            <select id="animal" name="animal" required>
+              <option value="">Choisir un animal</option>
+              <option value="biscuit">Biscuit</option>
+              <option value="gribouille">Gribouille</option>
+              <option value="milo">Milo</option>
+              <option value="moka">Moka</option>
+              <option value="nala">Nala</option>
+              <option value="pistache">Pistache</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="logement">Votre logement</label>
+            <select id="logement" name="logement" required>
+              <option value="">Choisir</option>
+              <option value="maison">Maison</option>
+              <option value="appartement">Appartement</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="animaux">Avez-vous d'autres animaux ?</label>
+            <select id="animaux" name="animaux" required>
+              <option value="">Choisir</option>
+              <option value="oui">Oui</option>
+              <option value="non">Non</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="projet">Votre projet d'adoption</label>
+            <textarea id="projet" name="projet" rows="5" required></textarea>
+          </div>
+
+          <div class="accord">
+            <input type="checkbox" id="accord" name="accord" required />
+            <label for="accord">J'accepte que mes données personnelles soient utilisées pour traiter ma demande d'adoption.</label>
+          </div>
+
+          <button class="bouton" type="submit">Envoyer ma demande</button>
+        </form>
+
+        <section class="localisation">
+          <h2>Où nous trouver ?</h2>
+          <p>Voici l'emplacement de notre refuge à Chartres :</p>
+          <div class="plan">
+            <iframe
+              src="https://www.google.com/maps?q=Chartres,France&output=embed"
+              title="Plan d'accès au refuge Les Pattes Libres à Chartres"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2026 Les Pattes Libres</p>
+    </footer>
+    <script src="./assets/js/site.js"></script>
+  </body>
+</html>
